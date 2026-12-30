@@ -23,7 +23,7 @@ A pesquisa segue o método [genealogia-pt](https://tomasvsantos.github.io/geneal
   ou `#/arvore/vertical`. Roda do rato para percorrer, Ctrl + roda ou dois dedos para o zoom, arrastar
   para mover, clicar numa pessoa para a ficha.
 - **Documentos**: todos os assentos lidos, filtráveis por lado, tipo e texto da transcrição.
-- **Pesquisa**: o que falta, as pistas por confirmar, as terras em estudo, onde já se procurou, os livros
+- **Pesquisa**: onde a pesquisa está e como retomá-la, o que falta, as pistas por confirmar, as terras em estudo, onde já se procurou, os livros
   lidos e a lista de alterações.
 - **Sobre**: rótulos (documentado, provável, hipótese, informação, não sei), pessoas vivas e fontes.
 

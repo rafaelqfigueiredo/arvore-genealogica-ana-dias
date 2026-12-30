@@ -148,6 +148,12 @@ window.DADOS = {
  "parentes": [],
  "documentos": [],
  "pesquisa": {
+  "estado": "Pesquisa parada desde 30-12-2026. Ainda não há certidões nem papéis antigos dos avós, e os nascimentos dos quatro avós (1919, 1925 e 1930) não estão em linha. Sem os nomes dos bisavós, não há mais nada que valha a pena ler em linha.",
+  "retomar": [
+   "Uma certidão de nascimento de um dos avós, em cópia integral: nomeia os pais e os avós de quem nasceu. A da avó Maria Celeste confirma o Amadeu Cardoso e dá o nome da mãe dela.",
+   "Um papel antigo da família, como uma cédula, um bilhete de identidade, uma certidão ou uma carta, com os nomes dos bisavós.",
+   "Uma lembrança nova: o nome, a data ou a terra de um bisavô. Com um nome, vale a pena ler os casamentos da 4.ª Conservatória de Lisboa, que estão em linha mas sem índice."
+  ],
   "falta": [
    "Os nomes do pai e da mãe da Ana, os pais do avô materno Joaquim e o pai da avó materna Luísa.",
    "Certidão de nascimento do pai, em cópia integral: deve nomear os avós paternos e, com eles, os pais da avó Maria Celeste.",
@@ -196,6 +202,7 @@ window.DADOS = {
   ["30-12-2026", "Com o acordo da família, a Ana e os avós paternos passam a aparecer com o nome completo, a data e a terra de nascimento."],
   ["30-12-2026", "Amadeu Cardoso entra na árvore como pai da avó paterna Maria Celeste (n.º 10), por informação da família. A avó Maria Celeste morreu em 2006 ou 2007. Nova pista fraca: um Amadeu batizado em Caria em 1879. Dez procuras novas, ainda sem documento lido."],
   ["30-12-2026", "Começa o lado materno: o avô Joaquim Ilídio Rodrigues (n.º 6), a avó Luísa Maria da Conceição Gervásio (n.º 7) e a mãe dela, Maria da Conceição Gervásio (n.º 15). Os avós paternos têm agora datas: a avó Maria Celeste nasceu a 11-08-1925 e morreu a 11-06-2013 (não em 2006 ou 2007); o avô João nasceu a 22-03, provavelmente de 1925, e morreu em 2003. Tudo informação da família."],
-  ["30-12-2026", "A avó Maria Celeste guarda também a primeira versão da família sobre a morte (2006 ou 2007), ao lado de 2013. O pai e a mãe da Ana ficam como «não sei», vivos presumidos, como no registo da pesquisa. Alcântara e Ajuda entram nas terras em estudo, com sete procuras novas no registo civil de Lisboa, ainda sem documento lido."]
+  ["30-12-2026", "A avó Maria Celeste guarda também a primeira versão da família sobre a morte (2006 ou 2007), ao lado de 2013. O pai e a mãe da Ana ficam como «não sei», vivos presumidos, como no registo da pesquisa. Alcântara e Ajuda entram nas terras em estudo, com sete procuras novas no registo civil de Lisboa, ainda sem documento lido."],
+  ["30-12-2026", "Pesquisa parada outra vez: ainda sem certidões nem papéis antigos dos avós, e os nascimentos dos avós não estão em linha. A página da pesquisa passa a dizer onde a pesquisa está e como retomá-la. A árvore não mudou."]
  ]
 };

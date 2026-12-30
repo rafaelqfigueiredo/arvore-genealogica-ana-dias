@@ -540,7 +540,10 @@
     var el = $('#vista-pesquisa'); if (el.dataset.feito) return;
     var P = D.pesquisa;
     var h = '<div><h2>Estado da pesquisa</h2><p>O que ainda falta encontrar, as pistas por confirmar, onde se procurou e que livros existem. A página vai sendo atualizada à medida que cada descoberta fica concluída; a lista de alterações está no fim.</p></div>';
-    h += '<div><h3>O que falta</h3>' + lista(P.falta);
+    h += '<div>';
+    if (P.estado) h += '<h3>Onde está a pesquisa</h3><p class="nota-doc">' + esc(P.estado) + '</p>';
+    if (P.retomar && P.retomar.length) h += '<h3>Como retomar</h3>' + lista(P.retomar);
+    h += '<h3>O que falta</h3>' + lista(P.falta);
     if (P.pistas && P.pistas.length) h += '<h3>Pistas (ainda não entram na árvore)</h3>' + lista(P.pistas);
     if (P.territorio && P.territorio.length) h += '<h3>Terras em estudo</h3>' + tabela(['Terra', 'Freguesia, concelho e distrito hoje', 'Livros conhecidos'], P.territorio.map(function (r) { return r.map(esc); }));
     h += '<h3>Procuras feitas</h3>' + tabela(['Data', 'O que se procurou', 'Onde', 'Resultado'], P.procuras.map(function (r) { return r.map(esc); }));
