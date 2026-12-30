@@ -408,7 +408,8 @@
       var conj = mapa[p.sosa % 2 ? p.sosa - 1 : p.sosa + 1];
       if (conj) fam.push([p.sosa % 2 ? 'Marido' : 'Mulher', conj.id]);
       var filho = mapa[Math.floor(p.sosa / 2)];
-      if (filho) fam.push(['Filho(a)', filho.id]);
+      // Sosa: pares são homens e ímpares mulheres; a pessoa de partida (n.º 1) é a Ana.
+      if (filho) fam.push([filho.sosa === 1 || filho.sosa % 2 ? 'Filha' : 'Filho', filho.id]);
     }
     if (fam.length) {
       h += '<h3>Família na linha direta</h3><ul class="familia">' + fam.map(function (f) {
