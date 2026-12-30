@@ -42,11 +42,12 @@ window.DADOS = {
    "papel": "",
    "viva": "viva",
    "anos": "",
-   "estado": "não sei",
+   "estado": "informação",
    "aka": "",
    "lugar": "",
    "texto": [
-    "[não sei] O lado materno ainda não foi começado."
+    "[informação] Filha dos avós maternos (n.º 6 e 7), segundo a família.",
+    "[não sei] O nome ainda não foi dado."
    ]
   },
   {
@@ -55,12 +56,12 @@ window.DADOS = {
    "nome": "João Costa Dias",
    "papel": "avô paterno",
    "viva": "",
-   "anos": "n. anos 20",
+   "anos": "1925? – 2003",
    "estado": "informação",
    "aka": "",
    "lugar": "Cova da Piedade",
    "texto": [
-    "[informação] Nasceu nos anos 20 na Cova da Piedade, hoje concelho de Almada (informação da família, não um registo lido).",
+    "[informação] Nasceu a 22 de março, provavelmente de 1925 (o ano é incerto), na Cova da Piedade, hoje concelho de Almada, e morreu em 2003 (informação da família, não um registo lido).",
     "[bloqueado] O nascimento é do registo civil, que começou em 1911. Não se encontrou em linha nenhum fundo da conservatória do registo civil de Almada; é provável que seja preciso pedir uma certidão ou usar documentos de família."
    ]
   },
@@ -70,14 +71,45 @@ window.DADOS = {
    "nome": "Maria Celeste Abrantes Lourenço Cardoso Dias",
    "papel": "avó paterna",
    "viva": "",
-   "anos": "anos 20 – 2006/2007",
+   "anos": "1925 – 2013",
    "estado": "informação",
    "aka": "",
    "lugar": "Charneca da Caparica",
    "texto": [
-    "[informação] Nasceu nos anos 20 na Charneca da Caparica, hoje concelho de Almada, e morreu em 2006 ou 2007, em terra que a família não disse (informação da família, não um registo lido). Ninguém na família sabe a data exata do nascimento.",
+    "[informação] Nasceu a 11 de agosto de 1925 na Charneca da Caparica, hoje concelho de Almada, e morreu a 11 de junho de 2013, em terra que a família não disse (informação da família, não um registo lido).",
     "[informação] Filha de Amadeu Cardoso, de Belmonte (n.º 10), segundo a família. Não se conhecem documentos dela guardados em casa.",
     "[bloqueado] O nascimento é do registo civil, que começou em 1911. Não se encontrou em linha nenhum fundo da conservatória do registo civil de Almada; é provável que seja preciso pedir uma certidão ou usar documentos de família."
+   ]
+  },
+  {
+   "id": "a6",
+   "sosa": 6,
+   "nome": "Joaquim Ilídio Rodrigues",
+   "papel": "avô materno",
+   "viva": "",
+   "anos": "1919 – 2004",
+   "estado": "informação",
+   "aka": "",
+   "lugar": "Alcântara",
+   "texto": [
+    "[informação] Nasceu a 13 de maio de 1919 em Alcântara, Lisboa, e morreu a 25 de julho de 2004 (informação da família, não um registo lido).",
+    "[não sei] Quem foram os pais."
+   ]
+  },
+  {
+   "id": "a7",
+   "sosa": 7,
+   "nome": "Luísa Maria da Conceição Gervásio",
+   "papel": "avó materna",
+   "viva": "",
+   "anos": "1930 – 2013",
+   "estado": "informação",
+   "aka": "",
+   "lugar": "Ajuda",
+   "texto": [
+    "[informação] Nasceu a 8 de setembro de 1930 na Ajuda, Lisboa, e morreu a 6 de novembro de 2013 (informação da família, não um registo lido).",
+    "[informação] Filha de Maria da Conceição Gervásio (n.º 15), segundo a família.",
+    "[não sei] O nome do pai."
    ]
   },
   {
@@ -92,8 +124,23 @@ window.DADOS = {
    "lugar": "Belmonte",
    "texto": [
     "[informação] Pai da avó paterna Maria Celeste (n.º 5) e natural de Belmonte, segundo a família. Ainda sem documento lido.",
-    "[não sei] Quando nasceu e quem foram os pais. Se a filha nasceu nos anos 20, ele terá nascido entre 1870 e 1900, mais ou menos.",
+    "[não sei] Quando nasceu e quem foram os pais. Como a filha nasceu em 1925, ele terá nascido entre 1870 e 1900, mais ou menos.",
     "[hipótese fraca] Em Caria, concelho de Belmonte, foi batizado a 10 de novembro de 1879 um Amadeu, filho de Vicente de Proença Ribeiro e de Joaquina Pereira (índice GeneaPT, assento ainda não lido). Os pais não têm o apelido Cardoso, por isso não se juntam sem outro indício."
+   ]
+  },
+  {
+   "id": "a15",
+   "sosa": 15,
+   "nome": "Maria da Conceição Gervásio",
+   "papel": "bisavó materna",
+   "viva": "",
+   "anos": "",
+   "estado": "informação",
+   "aka": "",
+   "lugar": "",
+   "texto": [
+    "[informação] Mãe da avó materna Luísa Maria da Conceição Gervásio (n.º 7), segundo a família.",
+    "[não sei] Quando e onde nasceu, e quem foram os pais."
    ]
   }
  ],
@@ -101,9 +148,9 @@ window.DADOS = {
  "documentos": [],
  "pesquisa": {
   "falta": [
-   "Os nomes do pai e da mãe, e o que a família sabe do lado materno.",
+   "Os nomes do pai e da mãe da Ana, os pais do avô materno Joaquim e o pai da avó materna Luísa.",
    "Certidão de nascimento do pai, em cópia integral: deve nomear os avós paternos e, com eles, os pais da avó Maria Celeste.",
-   "Certidões de nascimento dos avós paternos (anos 20, registo civil do concelho de Almada). Nascimentos com menos de 100 anos ficam na Conservatória; qualquer pessoa pode pedir a certidão no Civil Online, que dá os pais e a terra do pai.",
+   "Assentos de nascimento dos quatro avós, que dão os pais de cada um: os avós paternos em 1925, no registo civil do concelho de Almada; o avô materno em 1919, em Alcântara; a avó materna em 1930, na Ajuda, ambos em Lisboa. Nascimentos com menos de 100 anos ficam na Conservatória e pedem-se no Civil Online; os de 1925 e antes já passaram os 100 anos e podem estar no arquivo distrital.",
    "Batismo de Amadeu Cardoso em Belmonte. O índice GeneaPT de Belmonte acaba em 1869, por isso, sem uma data ou freguesia, os livros de 1870 a 1905 têm de ser lidos folha a folha (cerca de 800 imagens só para a paróquia de Belmonte de 1875 a 1900, cerca de 3.000 para as quatro paróquias do concelho de 1870 a 1905)."
   ],
   "pistas": [
@@ -128,13 +175,15 @@ window.DADOS = {
    ["30-12-2026", "Data de nascimento exata da avó Maria Celeste", "Família", "Ninguém sabe."],
    ["30-12-2026", "Registo civil de Almada dos anos 20 em linha", "FamilySearch, «Portugal, Setúbal, Civil Registration and Miscellaneous Records, 1649-1936»", "Só nascimentos e óbitos de 1880 a 1911. Nada dos anos 20."],
    ["30-12-2026", "Amadeu Cardoso, casamentos e «Belmonte» no Arquivo Distrital de Setúbal", "DigitArq (catálogo)", "Nada que sirva: processos judiciais de 1935 a 1970 sem pormenor e um Amadeu Augusto dos Santos casado em 1910 no Montijo."],
-   ["30-12-2026", "Livros de batismo de Belmonte de 1870 a 1911", "DigitArq, Arquivo Distrital de Castelo Branco (catálogo)", "Têm imagens em linha nas paróquias de Belmonte, Caria, Inguias e Maçainhas; na de Belmonte, um livro por ano (1887 tem 34 imagens). Os assentos dão só o primeiro nome da criança: procura-se um Amadeu com pai ou mãe Cardoso."]
+   ["30-12-2026", "Livros de batismo de Belmonte de 1870 a 1911", "DigitArq, Arquivo Distrital de Castelo Branco (catálogo)", "Têm imagens em linha nas paróquias de Belmonte, Caria, Inguias e Maçainhas; na de Belmonte, um livro por ano (1887 tem 34 imagens). Os assentos dão só o primeiro nome da criança: procura-se um Amadeu com pai ou mãe Cardoso."],
+   ["30-12-2026", "Datas dos avós e o lado materno", "Família", "Datas de nascimento e morte dos quatro avós, terras dos avós maternos (Alcântara e Ajuda, Lisboa) e o nome da mãe da avó materna. O ano de nascimento do avô João é incerto."]
   ],
   "livros": []
  },
  "alteracoes": [
   ["30-12-2026", "Página publicada: a pessoa de partida, os pais e os avós paternos como a família os conta, a pista de Amadeu Cardoso e as primeiras procuras nos catálogos. Ainda nenhum documento lido."],
   ["30-12-2026", "Com o acordo da família, a Ana e os avós paternos passam a aparecer com o nome completo, a data e a terra de nascimento."],
-  ["30-12-2026", "Amadeu Cardoso entra na árvore como pai da avó paterna Maria Celeste (n.º 10), por informação da família. A avó Maria Celeste morreu em 2006 ou 2007. Nova pista fraca: um Amadeu batizado em Caria em 1879. Dez procuras novas, ainda sem documento lido."]
+  ["30-12-2026", "Amadeu Cardoso entra na árvore como pai da avó paterna Maria Celeste (n.º 10), por informação da família. A avó Maria Celeste morreu em 2006 ou 2007. Nova pista fraca: um Amadeu batizado em Caria em 1879. Dez procuras novas, ainda sem documento lido."],
+  ["30-12-2026", "Começa o lado materno: o avô Joaquim Ilídio Rodrigues (n.º 6), a avó Luísa Maria da Conceição Gervásio (n.º 7) e a mãe dela, Maria da Conceição Gervásio (n.º 15). Os avós paternos têm agora datas: a avó Maria Celeste nasceu a 11-08-1925 e morreu a 11-06-2013 (não em 2006 ou 2007); o avô João nasceu a 22-03, provavelmente de 1925, e morreu em 2003. Tudo informação da família."]
  ]
 };
