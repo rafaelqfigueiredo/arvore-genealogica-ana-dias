@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Árvore genealógica — família Dias e Cardoso</title>
+<meta name="description" content="Árvore genealógica em construção, com os documentos lidos, a legenda e a transcrição de cada um.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+  <div class="marca">
+    <h1>Árvore genealógica</h1>
+    <p class="sub">Família Dias e Cardoso · em construção, atualizada a cada descoberta</p>
+  </div>
+  <nav class="abas" aria-label="Secções">
+    <a href="#/arvore" data-aba="arvore">Árvore</a>
+    <a href="#/documentos" data-aba="documentos">Documentos</a>
+    <a href="#/pesquisa" data-aba="pesquisa">Pesquisa</a>
+    <a href="#/sobre" data-aba="sobre">Sobre</a>
+  </nav>
+</header>
+
+<main>
+  <section id="vista-arvore" class="vista" hidden>
+    <div class="barra">
+      <label class="procura">
+        <span class="sr">Procurar pessoa</span>
+        <input id="procura-pessoa" type="search" list="lista-pessoas" placeholder="Procurar pessoa…" autocomplete="off">
+        <datalist id="lista-pessoas"></datalist>
+      </label>
+      <div class="segmento" role="group" aria-label="Orientação da árvore">
+        <button type="button" data-orient="horizontal" aria-pressed="true">Horizontal</button>
+        <button type="button" data-orient="vertical" aria-pressed="false">Vertical</button>
+      </div>
+      <div class="zoom" role="group" aria-label="Zoom">
+        <button type="button" data-zoom="mais" title="Aproximar" aria-label="Aproximar">+</button>
+        <button type="button" data-zoom="menos" title="Afastar" aria-label="Afastar">−</button>
+        <button type="button" data-zoom="ajustar" title="Ver a árvore inteira">Ver tudo</button>
+      </div>
+    </div>
+    <ul class="legenda-estados" id="legenda-estados" aria-label="Cores dos rótulos"></ul>
+    <div class="palco">
+      <svg id="arvore" role="tree" aria-label="Árvore genealógica"></svg>
+      <aside id="painel" class="painel" hidden aria-live="polite"></aside>
+    </div>
+  </section>
+
+  <section id="vista-documentos" class="vista" hidden>
+    <div class="barra">
+      <div class="segmento" role="group" aria-label="Lado">
+        <button type="button" data-filtro-lado="">Todos</button>
+        <button type="button" data-filtro-lado="paterno">Paterno</button>
+        <button type="button" data-filtro-lado="materno">Materno</button>
+      </div>
+      <div class="segmento" role="group" aria-label="Tipo">
+        <button type="button" data-filtro-tipo="">Todos os tipos</button>
+        <button type="button" data-filtro-tipo="Batismo">Batismos</button>
+        <button type="button" data-filtro-tipo="Casamento">Casamentos</button>
+        <button type="button" data-filtro-tipo="Óbito">Óbitos</button>
+      </div>
+      <label class="procura">
+        <span class="sr">Procurar nos documentos</span>
+        <input id="procura-docs" type="search" placeholder="Procurar nos textos…" autocomplete="off">
+      </label>
+    </div>
+    <p class="contagem" id="contagem-docs"></p>
+    <div id="grelha-docs" class="grelha"></div>
+  </section>
+
+  <section id="vista-pesquisa" class="vista texto" hidden></section>
+  <section id="vista-sobre" class="vista texto" hidden></section>
+</main>
+
+<div id="visor" class="visor" hidden role="dialog" aria-modal="true" aria-labelledby="visor-titulo"></div>
+
+<noscript><p class="aviso">Esta página precisa de JavaScript para mostrar a árvore e os documentos.</p></noscript>
+<script src="dados.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
