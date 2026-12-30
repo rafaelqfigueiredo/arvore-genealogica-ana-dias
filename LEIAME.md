@@ -51,9 +51,8 @@ Cada publicação junta uma linha em `alteracoes` e muda `atualizado`.
 
 ## Pessoas vivas e imagens
 
-- De quem está vivo, ou nasceu há menos de 110 anos sem óbito conhecido, só entram as iniciais ou o
-  parentesco, sem datas nem lugares de nascimento, até a família concordar com mais. Os dados completos
-  ficam fora deste repositório.
+- As pessoas vivas aparecem por extenso, com o acordo da família. O que se sabe delas vem da família e
+  está marcado como informação, porque os registos civis com menos de 100 anos não estão em linha.
 - As imagens de assentos são reproduções de livros de arquivos públicos consultados em linha.
   A reutilização está sujeita às condições de cada arquivo (no DigitArq, o Despacho n.º 6852/2015).
 - Se alguém aqui referido, ou um familiar, pedir uma correção ou que um nome saia, basta editar
